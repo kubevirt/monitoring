@@ -36,6 +36,7 @@ The following table contains all metrics from operators listed above. Each row r
 | kubevirt | `kubevirt_exportproxy_transfers_total` | Metric | Counter | Total admitted export transfers since startup. Excludes unauthorized and forbidden responses. |
 | kubevirt | `kubevirt_info` | Metric | Gauge | Version information. |
 | kubevirt | `kubevirt_node_deprecated_machine_types` | Metric | Gauge | List of deprecated machine types based on the capabilities of individual nodes, as detected by virt-handler. |
+| kubevirt | `kubevirt_node_machine_type_info` | Metric | Gauge | Machine types reported by virt-handler for each node, with deprecation status and the latest non-deprecated canonical version per machine family. |
 | kubevirt | `kubevirt_portforward_active_tunnels` | Metric | Gauge | Amount of active portforward tunnels, broken down by namespace and vmi name. |
 | kubevirt | `kubevirt_rest_client_rate_limiter_duration_seconds` | Metric | Histogram | Client side rate limiter latency in seconds. Broken down by verb and URL. |
 | kubevirt | `kubevirt_rest_client_request_latency_seconds` | Metric | Histogram | Request latency in seconds. Broken down by verb and URL. |
