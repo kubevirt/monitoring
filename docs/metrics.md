@@ -45,6 +45,7 @@ The following table contains all metrics from operators listed above. Each row r
 | kubevirt | `kubevirt_virt_api_ready_status` | Metric | Gauge | Indication for a virt-api server that is ready to serve requests. |
 | kubevirt | `kubevirt_virt_controller_leading_status` | Metric | Gauge | Indication for an operating virt-controller. |
 | kubevirt | `kubevirt_virt_controller_ready_status` | Metric | Gauge | Indication for a virt-controller that is ready to take the lead. |
+| kubevirt | `kubevirt_virt_handler_domain_list_errors_total` | Metric | Counter | Total number of errors encountered while listing libvirt domains. |
 | kubevirt | `kubevirt_virt_handler_ready_status` | Metric | Gauge | Indication for a virt-handler that is ready to serve requests. |
 | kubevirt | `kubevirt_virt_operator_leading_status` | Metric | Gauge | Indication for an operating virt-operator. |
 | kubevirt | `kubevirt_virt_operator_ready_status` | Metric | Gauge | Indication for a virt-operator that is ready to take the lead. |
